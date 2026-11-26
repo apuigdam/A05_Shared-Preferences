@@ -51,7 +51,7 @@ class MainActivity : AppCompatActivity() {
     }
 
     fun initUI(){
-        binding.btnRegist.setOnClickListener{accesToDatail()}
+        binding.btnLogin.setOnClickListener{accesToDatail()}
     }
 
     //Accedim a les dades guardades
