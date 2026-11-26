@@ -38,11 +38,9 @@ class MainActivity : AppCompatActivity() {
 
         // Accedim a les dades guardades
         checkUserValues()
-
     }
 
-    fun checkUserValues()
-    {
+    fun checkUserValues() {
         //Si tenim dades guardades obrirem directament la ResultActivity
         if(prefs.getName().isNotEmpty())
         {
@@ -50,7 +48,7 @@ class MainActivity : AppCompatActivity() {
         }
     }
 
-    fun initUI(){
+    fun initUI() {
         binding.btnLogin.setOnClickListener{accesToDatail()}
     }
 
