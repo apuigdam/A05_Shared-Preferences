@@ -27,14 +27,14 @@ class Prefs(val context: Context) {
     }
 
     // Funcions per recuperar dades
-    fun getName():String?{
-        return storage.getString(SHARED_NAME_KEY,"")
+    fun getName():String{
+        return storage.getString(SHARED_NAME_KEY,"")!!
     }
-    fun getSurname():String?{
-        return storage.getString(SHARED_SURNAME_KEY,"")
+    fun getSurname():String{
+        return storage.getString(SHARED_SURNAME_KEY,"")!!
     }
-    fun getGithub():String?{
-        return storage.getString(SHARED_GITHUB_KEY,"")
+    fun getGithub():String{
+        return storage.getString(SHARED_GITHUB_KEY,"")!!
     }
     fun getFormal():Boolean{
         return storage.getBoolean(SHARED_FORMAL_KEY,false)
