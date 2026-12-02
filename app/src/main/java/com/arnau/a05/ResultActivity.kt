@@ -36,7 +36,7 @@ class ResultActivity : AppCompatActivity() {
     fun InitUI() {
         binding.btnLogout.setOnClickListener {
             prefs.wipe()
-            onBackPressed()
+            finish()
         }
 
         val name: String = prefs.getName()
